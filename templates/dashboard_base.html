@@ -1,0 +1,345 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dashboard | AAU DMS</title>
+    <link rel="stylesheet" href="{% static 'css/student_dashboard.css' %}">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" aria-label="Main navigation">
+
+            <div class="sidebar-brand">
+                <img src="{% static 'images/aau.png' %}" alt="AAU Logo">
+
+                <h2>Dormitory Management System</h2>
+                <p>Addis Ababa University</p>
+            </div>
+
+            <nav>
+                <ul>
+                    <li>
+                        <a href="#dashboard">Dashboard</a>
+                    </li>
+
+                    <li>
+                        <a href="#dormitories">Dormitories</a>
+                    </li>
+
+                    <li>
+                        <a href="#accommodation">Accommodation</a>
+                    </li>
+
+                    <li>
+                        <a href="#maintenance">Maintenance Requests</a>
+                    </li>
+
+                    <li>
+                        <a href="#complaints">Complaints</a>
+                    </li>
+
+                    <li>
+                        <a href="#facilities">Facilities</a>
+                    </li>
+
+                    <li>
+                        <a href="#announcements">Announcements</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="logout">Logout</a>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content" id="dashboard">
+
+            <!-- TOP HEADER -->
+            <header class="dashboard-header">
+
+                <div class="header-title">
+                    <h2>Dashboard</h2>
+                </div>
+
+                <!-- SEARCH BAR -->
+                <form class="search" action="#" method="get">
+
+                    <input
+                        type="search"
+                        name="search"
+                        placeholder="Search..."
+                        aria-label="Search dashboard">
+
+                    <button type="submit">Search</button>
+
+                </form>
+
+                <!-- STUDENT PROFILE -->
+                <section class="profile-image">
+
+                    <div class="profile-info">
+                        <p>Student Name</p>
+                        <span>Student</span>
+                    </div>
+
+                    <img
+                        src="{% static 'images/profile.png' %}"
+                        alt="Student profile picture">
+
+                </section>
+
+            </header>
+
+
+            <!-- WELCOME SECTION -->
+            <section class="welcome-section">
+
+                <h1>Welcome Back, Student!</h1>
+
+                <p>
+                    Welcome to the AAU Dormitory Management System.
+                    Manage your accommodation and stay updated with
+                    the latest dormitory information.
+                </p>
+
+            </section>
+
+
+            <!-- DASHBOARD STATISTICS -->
+            <section class="dashboard-statistics">
+
+                <h2>Overview</h2>
+
+                <div class="statistics-container">
+
+                    <!-- DORMITORY CARD -->
+                    <article class="stat-card">
+
+                        <h3>My Dormitory</h3>
+
+                        <p>Block 05</p>
+
+                        <span>Assigned Dormitory</span>
+
+                    </article>
+
+
+                    <!-- ROOM CARD -->
+                    <article class="stat-card">
+
+                        <h3>Room Number</h3>
+
+                        <p>Room 204</p>
+
+                        <span>Current Room</span>
+
+                    </article>
+
+
+                    <!-- ACCOMMODATION CARD -->
+                    <article class="stat-card">
+
+                        <h3>Accommodation Status</h3>
+
+                        <p>Active</p>
+
+                        <span>Current Status</span>
+
+                    </article>
+
+
+                    <!-- MAINTENANCE CARD -->
+                    <article class="stat-card">
+
+                        <h3>Maintenance Requests</h3>
+
+                        <p>02</p>
+
+                        <span>Pending Requests</span>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUICK ACTIONS -->
+            <section class="quick-actions">
+
+                <h2>Quick Actions</h2>
+
+                <div class="actions-container">
+
+                    <article class="action-card">
+
+                        <h3>Maintenance Request</h3>
+
+                        <p>Report problems in your dormitory room.</p>
+
+                        <a href="#maintenance">Submit Request</a>
+
+                    </article>
+
+
+                    <article class="action-card">
+
+                        <h3>Submit Complaint</h3>
+
+                        <p>Submit a complaint about dormitory services.</p>
+
+                        <a href="#complaints">Submit Complaint</a>
+
+                    </article>
+
+
+                    <article class="action-card">
+
+                        <h3>Accommodation</h3>
+
+                        <p>View your current accommodation information.</p>
+
+                        <a href="#accommodation">View Details</a>
+
+                    </article>
+
+
+                    <article class="action-card">
+
+                        <h3>Facilities</h3>
+
+                        <p>Explore the facilities available in your dormitory.</p>
+
+                        <a href="#facilities">View Facilities</a>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- ANNOUNCEMENTS -->
+            <section class="announcements" id="announcements">
+
+                <h2>Latest Announcements</h2>
+
+                <div class="announcement-list">
+
+                    <article class="announcement-card">
+
+                        <h3>Dormitory Maintenance Notice</h3>
+
+                        <p>
+                            Students are informed that scheduled
+                            maintenance will take place in the dormitory.
+                        </p>
+
+                        <span>Posted: December 24, 2026</span>
+
+                    </article>
+
+
+                    <article class="announcement-card">
+
+                        <h3>Accommodation Information</h3>
+
+                        <p>
+                            Students are encouraged to check their
+                            accommodation information regularly.
+                        </p>
+
+                        <span>Posted: December 23, 2026</span>
+
+                    </article>
+
+
+                    <article class="announcement-card">
+
+                        <h3>Student Services Announcement</h3>
+
+                        <p>
+                            Contact the student services office if you
+                            experience any accommodation-related issues.
+                        </p>
+
+                        <span>Posted: December 22, 2026</span>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- RECENT ACTIVITIES -->
+            <section class="recent-activities">
+
+                <h2>Recent Activities</h2>
+
+                <div class="activities-container">
+
+                    <article class="activity-card">
+
+                        <h3>Maintenance Request</h3>
+
+                        <p>Water leakage reported in the bathroom.</p>
+
+                        <span>Status: Pending</span>
+
+                    </article>
+
+
+                    <article class="activity-card">
+
+                        <h3>Accommodation</h3>
+
+                        <p>Your accommodation information was updated.</p>
+
+                        <span>Status: Completed</span>
+
+                    </article>
+
+
+                    <article class="activity-card">
+
+                        <h3>Complaint</h3>
+
+                        <p>Noise complaint submitted.</p>
+
+                        <span>Status: Under Review</span>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+
+                <p>
+                    &copy; 2026 Addis Ababa University.
+                    Dormitory Management System.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

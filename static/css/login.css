@@ -1,0 +1,291 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.login-header {
+    text-align: center;
+    background: #142d4e;
+    color: white;
+    padding: 35px 20px;
+}
+
+.university-logo {
+    width: 75px;
+    height: 75px;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.login-header h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.login-header p {
+    margin: 0;
+    color: #cbd5e1;
+}
+
+.login-body {
+    padding: 30px;
+}
+
+.login-body h3 {
+    color: #142d4e;
+    margin-bottom: 5px;
+}
+
+.login-description {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.password-wrapper {
+    display: flex;
+    gap: 8px;
+}
+
+.password-wrapper button {
+    border: none;
+    background: #e2e8f0;
+    padding: 0 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 25px;
+    gap: 10px;
+}
+
+.login-options a {
+    text-decoration: none;
+    color: #2563eb;
+}
+
+.login-button {
+    width: 100%;
+    padding: 13px;
+    background: #142d4e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background: #1e40af;
+}
+
+.login-footer {
+    text-align: center;
+    padding: 20px;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.login-footer p {
+    line-height: 1.6;
+}body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+.login-header {
+    text-align: center;
+    background: #142d4e;
+    color: white;
+    padding: 35px 20px;
+}
+
+.university-logo {
+    width: 75px;
+    height: 75px;
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.login-header h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.login-header p {
+    margin: 0;
+    color: #cbd5e1;
+}
+
+.login-body {
+    padding: 30px;
+}
+
+.login-body h3 {
+    color: #142d4e;
+    margin-bottom: 5px;
+}
+
+.login-description {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.form-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.password-wrapper {
+    display: flex;
+    gap: 8px;
+}
+
+.password-wrapper button {
+    border: none;
+    background: #e2e8f0;
+    padding: 0 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 25px;
+    gap: 10px;
+}
+
+.login-options a {
+    text-decoration: none;
+    color: #2563eb;
+}
+
+.login-button {
+    width: 100%;
+    padding: 13px;
+    background: #142d4e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background: #1e40af;
+}
+
+.login-footer {
+    text-align: center;
+    padding: 20px;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.login-footer p {
+    line-height: 1.6;
+}
