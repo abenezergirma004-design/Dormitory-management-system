@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maintenance Requests</title>
+</head>
+<body>
+    <h1>Report a problem</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Submit</button>
+    </form>
+
+    <h2>My requests</h2>
+    <ul>
+        {% for item in items %}
+            <li>
+                <strong>{{ item.location }}</strong> ({{ item.get_status_display }})
+                <p>{{ item.problem }}</p>
+            </li>
+        {% empty %}
+            <li>No requests yet.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
