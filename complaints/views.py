@@ -5,7 +5,7 @@ from .forms import ComplaintForm
 from .models import Complaint
 
 
-@login_required
+@login_required(login_url='login')
 def complaint_list(request):
     if request.method == "POST":
         form = ComplaintForm(request.POST)
