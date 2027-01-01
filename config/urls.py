@@ -19,6 +19,7 @@ from django.urls import include, path
 from accounts import views
 
 urlpatterns = [
+        path('maintenance/', include('maintenance.urls')),
     path('admin/', admin.site.urls),
     path('', views.login_page, name='login'),
     # Student dashboard
