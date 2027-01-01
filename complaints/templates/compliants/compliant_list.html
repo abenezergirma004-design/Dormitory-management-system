@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Complaints</title>
+</head>
+<body>
+    <h1>Submit a complaint</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Submit</button>
+    </form>
+
+    <h2>My complaints</h2>
+    <ul>
+        {% for complaint in complaints %}
+            <li>
+                <strong>{{ complaint.title }}</strong> ({{ complaint.get_status_display }})
+                <p>{{ complaint.description }}</p>
+            </li>
+        {% empty %}
+            <li>No complaints yet.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
